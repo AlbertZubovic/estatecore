@@ -1,0 +1,45 @@
+name: Technical Debt
+description: Address technical shortcomings or maintainability concerns.
+title: "[DEBT] "
+type: Technical Debt
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Technical Debt Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Current Impact
+      description: Explain the risks or limitations.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Improvement
+
+  - type: textarea
+    id: affected-components
+    attributes:
+      label: Affected Components
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Implementation Risks
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Technical debt addressed.
+        - [ ] Existing behaviour preserved.
+        - [ ] Relevant tests pass.
+        - [ ] Documentation updated where applicable.

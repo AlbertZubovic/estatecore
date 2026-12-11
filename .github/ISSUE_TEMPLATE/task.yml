@@ -1,0 +1,39 @@
+name: Task
+description: Define an actionable unit of work.
+title: "[TASK] "
+type: Task
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Specification References
+      description: Link relevant requirements or design documents.
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation Checklist
+      value: |
+        - [ ] Implementation complete.
+        - [ ] Relevant tests added or updated.
+        - [ ] Documentation updated where applicable.
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+    validations:
+      required: true

@@ -1,0 +1,55 @@
+name: Epic
+description: Define a major business capability or objective.
+title: "[EPIC] "
+type: Epic
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What does this epic aim to achieve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-value
+    attributes:
+      label: Business Value
+      description: Why is this capability important?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Define what is included and excluded.
+
+  - type: textarea
+    id: features
+    attributes:
+      label: Features
+      description: Identify the associated features.
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Requirement References
+      placeholder: FR-001, NFR-001, BR-001
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] All associated features are complete.
+        - [ ] Business requirements are satisfied.
+        - [ ] Acceptance tests pass.
+    validations:
+      required: true

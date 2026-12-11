@@ -1,0 +1,52 @@
+name: Documentation
+description: Create, review or update project documentation.
+title: "[DOCS] "
+type: Documentation
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: Explain the purpose of this documentation.
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: Document Path
+      placeholder: docs/01-planning/scope.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Required Content
+      description: Define the sections and information required.
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Related Documents and Requirements
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Required sections completed.
+        - [ ] Content is accurate and consistent.
+        - [ ] Relevant references included.
+        - [ ] Documentation reviewed.
+        - [ ] File committed to the repository.
+    validations:
+      required: true

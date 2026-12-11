@@ -1,0 +1,48 @@
+name: User Story
+description: Define a requirement from the user's perspective.
+title: "[STORY] "
+type: Story
+
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User Story
+      value: |
+        As a ...
+        I want ...
+        So that ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Requirement References
+      placeholder: US-001, FR-001, BR-001
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        Given ...
+        When ...
+        Then ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-rules
+    attributes:
+      label: Applicable Business Rules
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes

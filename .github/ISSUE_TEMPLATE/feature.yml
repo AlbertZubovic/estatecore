@@ -1,0 +1,40 @@
+name: Feature
+description: Define a specific system capability.
+title: "[FEATURE] "
+type: Feature
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-value
+    attributes:
+      label: Business Value
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Requirement References
+      placeholder: FR-001, BR-001
+
+  - type: textarea
+    id: user-stories
+    attributes:
+      label: Associated User Stories
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+    validations:
+      required: true

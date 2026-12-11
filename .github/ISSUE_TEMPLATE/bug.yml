@@ -1,0 +1,61 @@
+name: Bug
+description: Report a software defect.
+title: "[BUG] "
+type: Bug
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        Environment:
+        Application version:
+        Browser:
+        Operating system:
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots and Logs
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Resolution Criteria
+      value: |
+        - [ ] Defect resolved.
+        - [ ] Regression test added where applicable.
+        - [ ] Existing tests pass.
