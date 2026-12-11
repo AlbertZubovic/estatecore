@@ -1,0 +1,94 @@
+# ==================================================
+# EstateCore - Git Attributes
+# ==================================================
+
+# --------------------------------------------------
+# Default text handling
+# --------------------------------------------------
+* text=auto eol=lf
+
+# --------------------------------------------------
+# Python / Django
+# --------------------------------------------------
+*.py text eol=lf
+*.pyi text eol=lf
+
+# --------------------------------------------------
+# JavaScript / TypeScript / React
+# --------------------------------------------------
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+
+# --------------------------------------------------
+# Configuration
+# --------------------------------------------------
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.conf text eol=lf
+Dockerfile* text eol=lf
+
+# --------------------------------------------------
+# Documentation and diagrams
+# --------------------------------------------------
+*.md text eol=lf
+*.mdx text eol=lf
+*.dbml text eol=lf
+*.sql text eol=lf
+*.drawio text eol=lf
+*.mmd text eol=lf
+*.puml text eol=lf
+*.svg text eol=lf
+
+# --------------------------------------------------
+# Scripts
+# --------------------------------------------------
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# --------------------------------------------------
+# Images
+# --------------------------------------------------
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.avif binary
+
+# --------------------------------------------------
+# Fonts
+# --------------------------------------------------
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+
+# --------------------------------------------------
+# Documents and archives
+# --------------------------------------------------
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.7z binary
+
+# --------------------------------------------------
+# Database files
+# --------------------------------------------------
+*.db binary
+*.sqlite binary
+*.sqlite3 binary

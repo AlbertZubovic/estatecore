@@ -1,0 +1,170 @@
+
+# ==================================================
+# EstateCore - Git Ignore
+# ==================================================
+
+# --------------------------------------------------
+# Environment variables and secrets
+# --------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials.json
+
+# --------------------------------------------------
+# Python
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+build/
+dist/
+wheels/
+
+# --------------------------------------------------
+# Python virtual environments
+# --------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --------------------------------------------------
+# Django
+# --------------------------------------------------
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+/backend/staticfiles/
+/backend/media/
+
+# --------------------------------------------------
+# Python testing and code quality
+# --------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# --------------------------------------------------
+# Node.js
+# --------------------------------------------------
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --------------------------------------------------
+# React / TypeScript / Vite
+# --------------------------------------------------
+dist/
+dist-ssr/
+.vite/
+.cache/
+*.tsbuildinfo
+.eslintcache
+
+# --------------------------------------------------
+# Frontend testing
+# --------------------------------------------------
+coverage/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+test-results/
+blob-report/
+
+# --------------------------------------------------
+# Docker local overrides
+# --------------------------------------------------
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# --------------------------------------------------
+# Local database files and backups
+# --------------------------------------------------
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.db-journal
+*.dump
+*.backup
+/backups/
+/postgres-data/
+
+# --------------------------------------------------
+# PyCharm / JetBrains
+# --------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --------------------------------------------------
+# Visual Studio Code
+# --------------------------------------------------
+.vscode/
+*.code-workspace
+
+# --------------------------------------------------
+# Windows
+# --------------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --------------------------------------------------
+# macOS
+# --------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --------------------------------------------------
+# Linux and temporary files
+# --------------------------------------------------
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# --------------------------------------------------
+# Application runtime files
+# --------------------------------------------------
+/logs/
+/tmp/
+/temp/
+*.pid
+*.pid.lock
