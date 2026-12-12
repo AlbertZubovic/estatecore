@@ -112,4 +112,83 @@ Support the management of growing property portfolios and accommodate
 evolving stakeholder requirements without introducing unnecessary
 operational complexity.
 
+## 5. Target Users and Stakeholders
 
+### 5.1 Target Users
+
+#### 5.1.1 Property Owners
+
+Property owners are individuals or organisations that own one or more
+properties. They require oversight of property condition, financial
+performance, occupancy status and ongoing management activities.
+
+Property owners are expected to utilise the platform to monitor rental
+income, track property expenses, review maintenance activities and
+oversee the performance of their property portfolios. Owners who
+directly manage their properties may also utilise the platform to
+undertake property management responsibilities.
+
+#### 5.1.2 Property Managers
+
+Property managers are individuals or organisations appointed by property
+owners to oversee the management of their properties. They are responsible
+for coordinating tenancy arrangements, rental administration, property
+inspections, maintenance activities and regulatory obligations.
+
+Property managers require visibility into outstanding tasks, upcoming
+deadlines, tenancy arrangements and property-related obligations across
+their managed property portfolios.
+
+Property managers are expected to utilise the platform to administer
+tenancies, coordinate maintenance activities, manage operational
+responsibilities and maintain communication with property owners,
+tenants and contractors.
+
+#### 5.1.3 Tenants
+
+Tenants are individuals or organisations that pay rent to occupy
+or use a property owned by another party. They are responsible for
+meeting their rental obligations and adhering to the terms of their
+rental agreements.
+
+Tenants are expected to utilise the platform to manage rental payments,
+access tenancy documentation, submit and track maintenance requests,
+and communicate with property owners and property managers regarding
+tenancy-related matters.
+
+#### 5.1.4 Contractors
+
+Contractors are individuals or organisations engaged to perform
+maintenance, repairs and other property-related services. They are
+responsible for completing agreed work in accordance with specified
+requirements, timeframes and contractual obligations.
+
+Contractors are expected to utilise the platform to receive and review
+job requests, coordinate work schedules, access relevant property and
+job information, communicate with relevant stakeholders, report work
+progress and manage invoicing and payment-related activities.
+
+#### 5.1.5 Platform Administrators
+
+Platform administrators are individuals responsible for overseeing
+the administration and operational integrity of EstateCore. Their
+responsibilities include managing user access, maintaining platform
+configurations and resolving administrative issues while supporting
+the secure and reliable operation of the platform.
+
+Platform administrators are expected to utilise the platform to manage
+user accounts, administer access permissions, monitor platform activity
+and address account-related and administrative issues.
+
+### 5.2 Stakeholders
+
+| Stakeholder                 | Interest and Responsibilities                                                             |
+|-----------------------------|-------------------------------------------------------------------------------------------|
+| Property Owners             | Property performance, asset condition and financial returns.                              |
+| Property Managers           | Operational efficiency, tenancy administration and regulatory compliance.                 |
+| Tenants                     | Quality of tenancy services, transparency and fulfilment of rental obligations.           |
+| Contractors                 | Maintenance coordination, work completion and timely compensation.                        |
+| Platform Administrators     | Platform governance, user administration and operational integrity.                       |
+| Regulatory Bodies           | Adherence to applicable property, tenancy and privacy regulations.                        |
+| Product Owner and Developer | Product direction, scope management, development, security and long-term maintainability. |
+| External Service Providers | Reliable service delivery and integration with the platform.                              |
