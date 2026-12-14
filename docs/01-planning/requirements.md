@@ -44,3 +44,46 @@ functionality.
 
 Functionality explicitly excluded from the project scope is
 not addressed within this document.
+
+### 1.3 Definitions and Terminology
+
+The following definitions and abbreviations establish a
+consistent understanding of the terminology used throughout
+this document.
+
+#### 1.3.1 Domain Terminology
+
+| Term                | Definition                                                                                                                                |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Agency              | A real estate organisation that manages residential rental protfolios through EstateCore.                                                 |
+| Organisation        | An independent agency environment within the platform.                                                                                    |
+| Multi-tenancy       | An architectural model in which multiple organisations share a platform while maintaining logical isolation of their data and operations. |
+| Property            | A residential real estate asset managed by an agency.                                                                                     |
+| Rental Unit         | An independently rentable residential space associated with a property.                                                                   |
+| Property Owner      | An individual or entity holding an ownership interest in a property.                                                                      |
+| Tenant              | An individual associated with a lease as a rental occupant.                                                                               |
+| Lease               | An agreement governing the rental of a rental unti for a specified period and defined conditions.                                         |
+| Rent Charge         | A financial obligation representing rent payable under a lease.                                                                           |
+| Payment Allocation  | The association of a received payment with one or more outstanding financial obligation.                                                  |
+| Maintenance Request | A reported issue requiring assessment or maintenance action.                                                                              |
+| Work Order          | An authorised instruction to undertake specified maintenance work.                                                                        |
+| Contractor          | An external service provider responsible for undertaking maintenance work.                                                                |
+| Stakeholder         | An individual or organisation with an interest in or interaction with the platform.                                                       |
+
+#### 1.3.2 Abbreviations and Acronyms
+
+| Abbreviation | Meaning                              |
+|--------------|--------------------------------------|
+| SRS          | Software Requirements Specification  |
+| MVP          | Minimum Viable Product               |
+| FR           | Functional Requirement               |
+| NFR          | Non-Functional Requirement           |
+| DR           | Data Requirement                     |
+| TR           | Technical Requirement                |
+| API          | Application Programming Interface    |
+| REST         | Representational State Transfer      |
+| RBAC         | Role-Based Access Control            |
+| UI           | User Interface                       |
+| UX           | User Experience                      |
+| WCAG         | Web Content Accessibility Guidelines |
+| AUD          | Australian Dollar                    |
