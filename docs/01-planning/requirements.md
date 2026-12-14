@@ -90,12 +90,43 @@ this document.
 
 ### 1.4 References
 
-The following documents and resources provide the foundation
-for the requirements defined within this document.
+The following documents, standards, guidelines and
+technical resources provide the foundation for the
+requirements defined within this document.
+
+#### 1.4.1 Internal Project Documents
 
 | Reference ID | Document                  | Description                                                                                                            |
 |--------------|---------------------------|------------------------------------------------------------------------------------------------------------------------|
 | REF-001      | [Project Scope](scope.md) | Defines the project objectives, stakeholders, functional scope, exclusions, assumptions and constraints of EstateCore. |
+
+#### 1.4.2 Standards and Guidelines
+
+| Reference ID | Document                                                                                                                      | Description                                                                             |
+|--------------|-------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| REF-002      | [OWASP Top 10](https://owasp.org/www-project-top-ten/)                                                                        | Provides guidance on common web application security risks.                             |
+| REF-003      | [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)                                                      | Provides guidance on security risks associated with application programming interfaces. |
+| REF-004      | [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) | Provides guidance for defining and verifying application security controls.             |
+| REF-005      | [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html)                                                           | Provides guidance on authentication, password security and authenticator management.    |
+| REF-006      | [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)                                              | Establishes web accessibility criteria for accessible user interfaces.                  |
+| REF-007      | [Australian Privacy Principles](https://www.oaic.gov.au/privacy/australian-privacy-principles)                                | Provides principles governing the handling and protection of personal information.      |
+| REF-008      | [RFC 9110 - HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)                                                           | Defines HTTP methods, status codes and communication semantics.                         |
+| REF-009      | [RFC 8259 - JSON](https://www.rfc-editor.org/rfc/rfc8259)                                                                     | Defines the JSON data interchange format.                                               |
+| REF-010      | [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)                                                            | Defines a standard for describing HTTP application programming interfaces.              |
+
+#### 1.4.3 Technical Documentation
+
+| Reference ID | Document                                                                      | Description                                                                                                  |
+|--------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| REF-011      | [Python Documentation](https://docs.python.org/3/)                            | Provides technical guidance for backend programming language requirements.                                   |
+| REF-012      | [Django Documentation](https://docs.djangoproject.com/)                       | Provides technical guidance for backend application development, authentication and data persistence.        |
+| REF-013      | [Django REST Framework Documentation](https://www.django-rest-framework.org/) | Provides technical guidance for REST API development and associated interface capabilities.                  |
+| REF-014      | [PostgreSQL Documentation](https://www.postgresql.org/docs/)                  | Provides technical guidance for relational data storage, integrity constraints and transactional operations. |
+| REF-015      | [React Documentation](https://react.dev/)                                     | Provides technical guidance for component-based frontend application development.                            |
+| REF-016      | [TypeScript Documentation](https://www.typescriptlang.org/docs/)              | Provides technical guidance for typed frontend application development.                                      |
+| REF-017      | [Docker Documentation](https://docs.docker.com/)                              | Provides technical guidance for application containerisation and runtime environments.                       |
+| REF-018      | [GitHub Actions Documentation](https://docs.github.com/en/actions)            | Provides technical guidance for continuous integration and deployment automation.                            |
+| REF-019      | [Stripe Documentation](https://docs.stripe.com/)                              | Provides technical guidance for electronic payment processing and payment service integration.               |
 
 ## 2. Requirement Conventions
 
@@ -4401,3 +4432,532 @@ and associated financial transaction management.
   - Payment integration supports Stripe's testing
     environment without processing real funds.
 
+## 7. Requirement Verification
+
+Requirement verification establishes the processes
+and criteria used to determine whether EstateCore
+satisfies its documented system requirements.
+
+All functional, non-functional, data and technical
+requirements shall be subject to appropriate
+verification activities throughout the system
+development lifecycle.
+
+Verification activities shall provide objective
+evidence that implemented system functionality,
+quality attributes, data characteristics and
+technical capabilities satisfy their corresponding
+requirements.
+
+The detailed verification procedures, test cases,
+testing environments and supporting tools shall
+be established within the system test plan.
+
+### 7.1 Verification Methods
+
+Each requirement shall be verified using one or
+more appropriate verification methods according
+to its nature, complexity and associated risk.
+
+#### 7.1.1 Verification Method Classification
+
+The following verification methods shall be used
+to evaluate system requirements.
+
+| Method        | Description                                                                                                                                                       |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Inspection    | Examination of source code, documentation, configuration, system artefacts or other relevant information to determine compliance with specified requirements.     |
+| Analysis      | Evaluation of system characteristics, measurements, calculations or collected information to determine whether specified requirements have been satisfied.        |
+| Demonstration | Execution of system functionality under defined conditions to demonstrate that expected capabilities and behaviours are available.                                |
+| Testing       | Controlled execution of system operations using defined inputs, conditions and expected outcomes to determine whether specified requirements have been satisfied. |
+
+#### 7.1.2 Verification Method Selection
+
+Verification methods shall be selected according
+to the following considerations:
+
+- Requirement type and characteristics.
+- Defined requirement verification criteria.
+- Business importance and requirement priority.
+- Associated operational and technical risks.
+- Security, privacy and data integrity implications.
+- Availability of appropriate verification tools
+  and environments.
+- Reproducibility of verification outcomes.
+- Required verification evidence.
+
+Multiple verification methods may be applied to
+an individual requirement where necessary to
+provide sufficient evidence of compliance.
+
+#### 7.1.3 Automated and Manual Verification
+
+Verification activities may be performed using
+automated or manual procedures.
+
+Automated verification shall be utilised where
+practical to support consistent, repeatable and
+efficient evaluation of system requirements.
+
+Manual verification shall be utilised where
+human judgement, observation or evaluation is
+necessary to determine requirement satisfaction.
+
+Requirements associated with critical business
+rules, financial integrity, access control and
+organisational data isolation shall be supported
+by appropriate automated verification wherever
+technically feasible.
+
+#### 7.1.4 Verification Evidence
+
+Verification activities shall produce appropriate
+evidence to support their recorded outcomes.
+
+Verification evidence may include:
+
+- Automated test execution results.
+- Manual verification records.
+- Source code and configuration inspection records.
+- Performance and scalability measurement results.
+- Security assessment results.
+- Accessibility and usability evaluation results.
+- Database integrity verification results.
+- Deployment and recovery verification records.
+- Supporting documentation and system artefacts.
+
+Verification evidence shall be identifiable,
+reviewable and traceable to its corresponding
+requirement identifiers.
+
+### 7.2 Verification Criteria
+
+Each requirement shall define specific verification
+criteria that establish the conditions necessary
+to demonstrate that the requirement has been
+satisfied.
+
+Verification criteria shall provide an objective
+basis for evaluating requirement implementation
+and determining requirement verification outcomes.
+
+#### 7.2.1 Verification Criteria Characteristics
+
+Verification criteria shall be:
+
+- Specific - clearly identify the condition or
+  behaviour being evaluated.
+- Measurable - support objective assessment
+  wherever applicable.
+- Unambiguous - permit consistent interpretation
+  of expected outcomes.
+- Relevant - directly relate to the corresponding
+  requirement.
+- Reproducible - support consistent evaluation
+  under equivalent verification conditions.
+- Achievable - permit verification using appropriate
+  tools, environments and procedures.
+- Traceable - maintain an identifiable relationship
+  with the corresponding requirement.
+
+#### 7.2.2 Verification Coverage
+
+Verification activities shall address applicable
+requirement verification criteria, including:
+
+- Expected system behaviour under valid conditions.
+- System behaviour under invalid conditions.
+- Boundary values and constraint violations.
+- Authentication and authorisation conditions.
+- Organisational data isolation conditions.
+- Concurrent operation conditions.
+- Failure and recovery conditions.
+- Applicable performance and operational thresholds.
+- Applicable security and data integrity constraints.
+
+The extent of verification coverage shall be
+determined according to the characteristics and
+associated risks of each requirement.
+
+#### 7.2.3 Verification Status Classification
+
+Each requirement shall be assigned a verification
+status reflecting its current verification outcome.
+
+| Status         | Description                                                                                                                |
+|----------------|----------------------------------------------------------------------------------------------------------------------------|
+| Not Verified   | Required verification activities have not yet been completed.                                                              |
+| Passed         | All applicable verification criteria have been satisfied and supported by sufficient evidence.                             |
+| Failed         | One or more applicable verification criteria have not been satisfied.                                                      |
+| Blocked        | Verification cannot be completed due to an unresolved dependency, environmental limitation or other identified impediment. |
+| Not Applicable | Verification is not applicable to the evaluated release or configuration, with documented justification.                   |
+
+Verification statuses shall be updated following
+applicable verification activities.
+
+Failed and blocked verification outcomes shall
+be documented and associated with appropriate
+corrective actions or unresolved dependencies.
+
+Requirements classified as Not Applicable shall
+include documented justification and shall not
+be considered successfully verified.
+
+#### 7.2.4 Requirement Satisfaction
+
+A requirement shall be considered satisfied when:
+
+- All applicable verification criteria have
+  been successfully evaluated.
+- Appropriate verification methods have
+  been completed.
+- Sufficient verification evidence is available.
+- Verification outcomes are documented.
+- No unresolved verification failures remain
+  against the requirement.
+
+A requirement shall not be considered satisfied
+solely because its associated implementation
+activities have been completed.
+
+#### 7.2.5 Release Verification Criteria
+
+An application release shall be evaluated against
+the requirements assigned to its corresponding
+release classification.
+
+The following conditions shall be satisfied
+before a release is considered complete:
+
+- All applicable Must Have requirements assigned
+  to the release have achieved a Passed
+  verification status.
+- Implemented Should Have and Could Have
+  requirements have been appropriately verified.
+- Deferred or unimplemented requirements are
+  explicitly documented.
+- No unresolved critical security, financial
+  integrity or organisational data isolation
+  failures remain.
+- Applicable regression verification activities
+  have been successfully completed.
+- Applicable deployment and recovery verification
+  activities have been completed.
+- Requirement verification outcomes and supporting
+  evidence are documented and reviewable.
+
+Requirements assigned to subsequent releases
+shall not prevent completion of an earlier
+release unless they represent an unresolved
+dependency of that release.
+
+#### 7.2.6 Requirement Reverification
+
+Previously verified requirements shall be subject
+to reverification where changes may affect their
+continued satisfaction.
+
+Reverification may be required following:
+
+- Requirement modifications.
+- Business rule modifications.
+- Application functionality changes.
+- Database schema changes.
+- Application interface changes.
+- Security configuration changes.
+- Infrastructure or deployment changes.
+- External service integration changes.
+- Defect resolution.
+
+Reverification activities shall evaluate affected
+requirements and applicable dependent requirements
+to ensure that previously established system
+behaviour remains consistent with the documented
+requirements.
+
+Detailed reverification and regression testing
+procedures shall be established within the
+system test plan.
+
+## 8. Requirement Traceability
+
+Requirement traceability establishes and maintains
+identifiable relationships between system requirements
+and their associated project sources, business rules,
+design artefacts, implementation activities and
+verification evidence.
+
+Traceability shall support consistent alignment
+between the approved project scope, documented
+system requirements and implemented system
+functionality throughout the development lifecycle.
+
+Each requirement shall be identifiable and traceable
+through its unique requirement identifier established
+in Section 2.1.
+
+### 8.1 Traceability Objectives
+
+Requirement traceability shall support the following
+objectives:
+
+- Ensure system requirements remain aligned with
+  approved project objectives and scope.
+- Establish identifiable relationships between
+  requirements and their originating sources.
+- Support identification of requirement dependencies.
+- Maintain alignment between requirements and
+  applicable business rules.
+- Establish relationships between requirements
+  and system design artefacts.
+- Support planning and tracking of implementation
+  activities.
+- Ensure requirements are supported by appropriate
+  verification activities and evidence.
+- Support evaluation of requirement coverage.
+- Facilitate requirement change impact analysis.
+- Support identification of missing, duplicated
+  or unsupported functionality.
+- Maintain accountability throughout the system
+  development lifecycle.
+
+### 8.2 Traceability Relationships
+
+Requirement traceability shall support identifiable
+relationships between requirements and applicable
+project artefacts.
+
+#### 8.2.1 Traceability Artefacts
+
+The following project artefacts may participate
+in requirement traceability relationships.
+
+| Artefact              | Traceability Purpose                                                                                      |
+|-----------------------|-----------------------------------------------------------------------------------------------------------|
+| Project Scope         | Establishes the originating project objectives, functional boundaries and constraints.                    |
+| System Requirements   | Defines expected system capabilities, quality attributes, data characteristics and technical constraints. |
+| Business Rules        | Defines applicable domain policies, operational constraints and business logic.                           |
+| Epics                 | Groups related requirements and development activities into major business capabilities.                  |
+| Features              | Represents identifiable system capabilities associated with one or more requirements.                     |
+| User Stories          | Represents stakeholder needs and expected outcomes associated with system functionality.                  |
+| Domain Model          | Represents domain entities, relationships and conceptual business structures.                             |
+| Database Schema       | Represents persistent data structures, relationships and integrity constraints.                           |
+| System Architecture   | Represents application components, responsibilities and technical design decisions.                       |
+| API Design            | Represents application interfaces and communication contracts.                                            |
+| Security Design       | Represents security mechanisms, access control and protective measures.                                   |
+| UI/UX Design          | Represents user interfaces, interactions and user experience considerations.                              |
+| Implementation Tasks  | Represents development activities necessary to implement system requirements.                             |
+| Pull Requests         | Represents identifiable changes associated with implementation activities.                                |
+| Test Cases            | Defines procedures and expected outcomes used to verify system requirements.                              |
+| Verification Evidence | Provides evidence of requirement verification outcomes.                                                   |
+
+#### 8.2.2 Backward Traceability
+
+Backward traceability shall establish relationships
+between system requirements and their originating
+sources.
+
+Backward traceability shall support identification of:
+
+- Associated project objectives and scope provisions.
+- Applicable stakeholder needs.
+- Applicable business rules.
+- Referenced standards and external constraints.
+- Derived system quality and technical objectives.
+- Supporting design decisions where applicable.
+
+Each requirement shall identify its originating
+source through the Source attribute established
+in Section 2.4.
+
+Derived requirements shall identify their originating
+objective, constraint or rationale where applicable.
+
+#### 8.2.3 Forward Traceability
+
+Forward traceability shall establish relationships
+between system requirements and the artefacts
+associated with their design, implementation
+and verification.
+
+Forward traceability shall support identification of:
+
+- Associated epics, features and user stories.
+- Applicable system design artefacts.
+- Associated implementation tasks.
+- Associated source code changes and pull requests.
+- Applicable verification methods and test cases.
+- Recorded verification outcomes and evidence.
+
+Forward traceability relationships shall be
+established progressively as corresponding
+project artefacts are developed.
+
+#### 8.2.4 Bidirectional Traceability
+
+Traceability relationships shall support navigation
+from requirements to their associated project
+artefacts and from project artefacts to their
+corresponding requirements.
+
+Traceability relationships may represent
+one-to-one, one-to-many or many-to-many
+associations according to the characteristics
+of the related artefacts.
+
+A requirement may be associated with multiple
+design artefacts, implementation activities
+and verification procedures.
+
+Similarly, an individual project artefact may
+support multiple system requirements.
+
+### 8.3 Requirement Traceability Matrix
+
+A Requirement Traceability Matrix (RTM) shall
+be maintained to record and manage identifiable
+relationships between system requirements and
+their associated project artefacts.
+
+The Requirement Traceability Matrix shall support
+evaluation of requirement coverage, implementation
+progress and verification status.
+
+#### 8.3.1 Traceability Matrix Attributes
+
+The Requirement Traceability Matrix shall support
+the following attributes where applicable.
+
+| Attribute                 | Description                                                             |
+|---------------------------|-------------------------------------------------------------------------|
+| Requirement Identifier    | Unique identifier of the corresponding system requirement.              |
+| Requirement Title         | Descriptive title of the corresponding requirement.                     |
+| Source Reference          | Originating project scope provision, objective, standard or constraint. |
+| Priority                  | Assigned requirement priority classification.                           |
+| Release                   | Assigned requirement release classification.                            |
+| Business Rule References  | Identifiers of associated business rules.                               |
+| Epic References           | Identifiers of associated epics.                                        |
+| Feature References        | Identifiers of associated features.                                     |
+| User Story References     | Identifiers of associated user stories.                                 |
+| Design References         | References to applicable system design artefacts.                       |
+| Implementation References | References to associated implementation activities.                     |
+| Verification Method       | Method or methods used to verify the requirement.                       |
+| Test Case References      | Identifiers of associated test cases where applicable.                  |
+| Verification Status       | Current requirement verification outcome.                               |
+| Evidence References       | References to supporting verification evidence.                         |
+
+Traceability attributes shall be populated
+progressively as corresponding project artefacts
+become available.
+
+Attributes that are not applicable shall be
+identified accordingly where necessary.
+
+#### 8.3.2 Traceability Matrix Management
+
+The Requirement Traceability Matrix shall be
+maintained as a separate project artefact.
+
+Traceability information may be maintained
+through structured documentation, project
+management records or other appropriate
+traceability mechanisms.
+
+References to project artefacts shall utilise
+stable identifiers or identifiable references
+where available.
+
+Traceability information shall remain consistent
+with the current approved system requirements
+and associated project artefacts.
+
+### 8.4 Traceability Maintenance
+
+Requirement traceability shall be maintained
+throughout the system development lifecycle.
+
+Traceability relationships shall be established
+or reviewed following applicable project
+activities, including:
+
+- Creation or modification of system requirements.
+- Definition or modification of business rules.
+- Creation or modification of epics, features
+  and user stories.
+- Development or modification of system design
+  artefacts.
+- Creation or completion of implementation
+  activities.
+- Development or modification of test cases.
+- Execution of requirement verification activities.
+- Resolution of identified defects.
+- Modification of project scope or release
+  classifications.
+
+Requirement identifiers shall remain consistent
+throughout associated project artefacts.
+
+Traceability relationships shall be reviewed
+periodically to identify:
+
+- Requirements without identifiable sources.
+- Requirements without applicable design references.
+- Requirements without associated implementation
+  activities where required.
+- Requirements without appropriate verification
+  coverage.
+- Project artefacts without identifiable
+  requirement associations where required.
+- Obsolete or inconsistent traceability references.
+- Requirements affected by unresolved dependencies.
+
+Traceability reviews shall consider the current
+development stage and release classification
+of each requirement.
+
+Incomplete traceability relationships shall not
+automatically indicate a defect where the
+corresponding project artefacts have not yet
+been developed.
+
+### 8.5 Requirement Change Impact Analysis
+
+Proposed requirement modifications shall be
+evaluated to determine their potential impact
+on associated system requirements and project
+artefacts.
+
+Requirement change impact analysis shall consider
+applicable impacts on:
+
+- Project objectives and scope.
+- Stakeholder needs and operational processes.
+- Requirement priorities and release classifications.
+- Related and dependent requirements.
+- Business rules and domain relationships.
+- Database structures and data integrity.
+- Application architecture and interfaces.
+- Security and privacy controls.
+- User interfaces and interactions.
+- Implementation activities and project milestones.
+- Verification criteria and test cases.
+- Previously recorded verification outcomes.
+- Infrastructure and deployment requirements.
+- External service integrations.
+
+Identified impacts shall be reviewed before
+proposed requirement changes are approved
+and incorporated into the system requirements
+specification.
+
+Affected project artefacts and traceability
+relationships shall be updated following
+approved requirement changes.
+
+Previously verified requirements shall be
+subject to applicable reverification in
+accordance with Section 7.2.6.
+
+Requirement changes shall preserve historical
+traceability and identifier consistency in
+accordance with Section 2.1.
